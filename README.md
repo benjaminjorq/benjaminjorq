@@ -20,7 +20,7 @@ I build end-to-end data pipelines, applying process engineering rigor to data qu
 ## 🚀 Featured Projects
 
 ### 📌 [Industrial Maintenance Pipeline](https://github.com/benjaminjorq/industrial-maintenance-pipeline)
-*Batch data pipeline for industrial maintenance, with a Medallion architecture on GCP.*
+*Batch data pipeline for industrial maintenance, with a Medallion architecture on Google Cloud Platform (GCP).*
 
 - Multi-source ingestion from **PostgreSQL and SFTP**, unifying internal and external data in a single ETL flow.
 - **Bronze/Silver/Gold** architecture with **Cloud Storage and BigQuery** as the storage and analytics layers.
